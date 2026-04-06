@@ -1,0 +1,9 @@
+{
+  "200": "#array",
+  "404": {
+    "description": "#string"
+  },
+  "500": {
+    "description": "#string"
+  }
+}

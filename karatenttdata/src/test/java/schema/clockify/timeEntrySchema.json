@@ -1,0 +1,35 @@
+{
+  "200": {
+    "id": "#string",
+    "description": "#string",
+    "tagIds": "#null",
+    "userId": "#string",
+    "billable": "#boolean",
+    "taskId": "#null",
+    "projectId": "#string",
+    "workspaceId": "#string",
+    "timeInterval": {
+      "start": "#string",
+      "end": "#string",
+      "duration": "#string"
+    },
+    "customFieldValues": "#array",
+    "type": "#string",
+    "kioskId": "#null",
+    "hourlyRate": {
+      "amount": "#number",
+      "currency": "#string"
+    },
+    "costRate": {
+      "amount": "#number",
+      "currency": "#string"
+    },
+    "isLocked": "#boolean"
+  },
+  "404": {
+    "description": "#string"
+  },
+  "500": {
+    "description": "#string"
+  }
+}

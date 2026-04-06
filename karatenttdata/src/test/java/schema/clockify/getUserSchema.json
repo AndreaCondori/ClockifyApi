@@ -1,0 +1,54 @@
+{
+    "200": {
+        "id": "#string",
+        "email": "#string",
+        "name": "#string",
+        "memberships": "#array",
+        "profilePicture": "#string",
+        "activeWorkspace": "#string",
+        "defaultWorkspace": "#string",
+        "settings": {
+            "weekStart": "#string",
+            "timeZone": "#string",
+            "timeFormat": "#string",
+            "dateFormat": "#string",
+            "sendNewsletter": "#boolean",
+            "weeklyUpdates": "#boolean",
+            "longRunning": "#boolean",
+            "scheduledReports": "#boolean",
+            "approval": "#boolean",
+            "pto": "#boolean",
+            "alerts": "#boolean",
+            "reminders": "#boolean",
+            "timeTrackingManual": "#boolean",
+            "summaryReportSettings": {
+                "group": "#string",
+                "subgroup": "#string"
+            },
+            "isCompactViewOn": "#boolean",
+            "dashboardSelection": "#string",
+            "dashboardViewType": "#string",
+            "dashboardPinToTop": "#boolean",
+            "projectListCollapse": "#number",
+            "collapseAllProjectLists": "#boolean",
+            "groupSimilarEntriesDisabled": "#boolean",
+            "myStartOfDay": "#string",
+            "projectPickerTaskFilter": "#boolean",
+            "lang": "#string",
+            "multiFactorEnabled": "#boolean",
+            "theme": "#string",
+            "scheduling": "#boolean",
+            "onboarding": "#boolean",
+            "invoiceReminders": "#boolean",
+            "showOnlyWorkingDays": "#boolean"
+        },
+        "status": "#string",
+        "customFields": "#array"
+    },
+    "404": {
+        "description": "#string"
+    },
+    "500": {
+        "description": "#string"
+    }
+}
