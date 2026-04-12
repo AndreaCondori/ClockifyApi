@@ -14,10 +14,7 @@ function fn() {
   };
   if (env == 'dev') {
     config.baseURL = 'https://api.clockify.me/api/v1';
-    config.apiKey = karate.properties['clockify.apiKey'] || 'YOUR_CLOCKIFY_API_KEY';
-    config.workspaceId = karate.properties['clockify.workspaceId'] || 'YOUR_WORKSPACE_ID';
-    config.userId = karate.properties['clockify.userId'] || 'YOUR_USER_ID';
-    config.projectId = karate.properties['clockify.projectId'] || 'YOUR_PROJECT_ID';
+  
   } else if (env == 'cert') {
     config.baseURL = 'https://api.clockify.me/api/v1';
     config.apiKey = karate.properties['clockify.apiKey'] || 'YOUR_CLOCKIFY_API_KEY';

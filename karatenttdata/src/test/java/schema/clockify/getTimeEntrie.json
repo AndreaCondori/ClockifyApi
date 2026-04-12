@@ -2,12 +2,13 @@
   "200": {
     "id": "#string",
     "description": "#string",
-    "tagIds": "#null",
+    "tagIds": "#array",
     "userId": "#string",
     "billable": "#boolean",
-    "taskId": "#null",
+    "taskId": "#? _ == null || _ instanceof java.util.List",
     "projectId": "#string",
-    "workspaceId": "#string",
+        "workspaceId": "#string",
+
     "timeInterval": {
       "start": "#string",
       "end": "#string",
@@ -25,6 +26,7 @@
       "currency": "#string"
     },
     "isLocked": "#boolean"
+    
   },
   "404": {
     "description": "#string"

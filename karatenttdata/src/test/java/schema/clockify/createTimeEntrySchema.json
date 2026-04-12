@@ -1,0 +1,30 @@
+{
+  "200": {
+    "id": "#string",
+    "description": "#string",
+    "tagIds": "#array",
+    "userId": "#string",
+    "billable": "#boolean",
+    "taskId": "#array",
+    "projectId": "#string",
+        "workspaceId": "#string",
+
+    "timeInterval": {
+      "start": "#string",
+      "end": "#string",
+      "duration": "#string"
+    },
+        "isLocked": "#boolean",
+
+    "customFieldValues": "#array",
+    "type": "#string",
+    "kioskId": "#null"
+    
+  },
+  "404": {
+    "description": "#string"
+  },
+  "500": {
+    "description": "#string"
+  }
+}

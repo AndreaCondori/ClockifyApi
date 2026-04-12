@@ -1,14 +1,15 @@
 Feature: Listar Time Entries en Clockify
 
   Background:
-    * url config.baseURL
+    * url baseURL
     * def headers = read('classpath:schema/clockify/headers.json')
-    * header headers
-    * def userInfo = callonce read('classpath:bdd/clockify/user/getUser.feature')
+    * configure headers = headers
+    * def userInfo = callonce read('classpath:bdd/clockify/user/getUser.feature@userClock')
+    * print 'User info obtenida en background:', userInfo
     * def workspaceId = userInfo.workspaceId
     * def userId = userInfo.userId
 
-  @clockify @timeEntries @list @smoke
+  @clockify @timeEntriesList @list @smoke
   Scenario: Listar los time entries del usuario autenticado
     Given path 'workspaces', workspaceId, 'user', userId, 'time-entries'
     When method get
