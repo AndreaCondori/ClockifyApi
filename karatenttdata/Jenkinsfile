@@ -19,9 +19,9 @@ pipeline {
        stage('Run Tests') {
             steps {
                 dir('karatenttdata') {
-                    sh """
-                    mvn clean test \
-                    -Dkarate.env=${params.ENV} \
+                    bat """
+                    mvn clean test ^
+                    -Dkarate.env=${params.ENV} ^
                     -Dkarate.options="--tags ${params.TAGS}"
                     """
                 }
