@@ -1,0 +1,35 @@
+pipeline {
+    agent any
+
+    parameters {
+        string(name: 'BRANCH', defaultValue: 'main', description: 'Branch a ejecutar')
+        choice(name: 'ENV', choices: ['qa', 'dev', 'staging'], description: 'Ambiente')
+        string(name: 'TAGS', defaultValue: '@smoke', description: 'Tags de Karate')
+    }
+
+    stages {
+
+        stage('Checkout') {
+            steps {
+                git branch: "${params.BRANCH}", 
+                    url: 'https://github.com/AndreaCondori/ClockifyApi.git'
+            }
+        }
+
+        stage('Run Tests') {
+            steps {
+                sh """
+                mvn clean test \
+                -Dkarate.env=${params.ENV} \
+                -Dkarate.options="--tags ${params.TAGS}"
+                """
+            }
+        }
+
+        stage('Guardar Reportes') {
+            steps {
+                archiveArtifacts artifacts: 'target/karate-reports/**'
+            }
+        }
+    }
+}
