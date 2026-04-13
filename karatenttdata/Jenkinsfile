@@ -16,13 +16,15 @@ pipeline {
             }
         }
 
-        stage('Run Tests') {
+       stage('Run Tests') {
             steps {
-                sh """
-                mvn clean test \
-                -Dkarate.env=${params.ENV} \
-                -Dkarate.options="--tags ${params.TAGS}"
-                """
+                dir('karatenttdata') {
+                    sh """
+                    mvn clean test \
+                    -Dkarate.env=${params.ENV} \
+                    -Dkarate.options="--tags ${params.TAGS}"
+                    """
+                }
             }
         }
 
