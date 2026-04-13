@@ -30,7 +30,7 @@ pipeline {
 
         stage('Guardar Reportes') {
             steps {
-                archiveArtifacts artifacts: 'target/karate-reports/**'
+                archiveArtifacts artifacts: 'karatenttdata/target/karate-reports/**'
             }
         }
     }
